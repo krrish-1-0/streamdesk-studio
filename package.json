@@ -1,0 +1,16 @@
+{
+  "name": "streamdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local media downloader",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  }
+}

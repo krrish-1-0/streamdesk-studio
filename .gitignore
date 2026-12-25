@@ -1,0 +1,9 @@
+node_modules/
+.downloads/
+.runtime/
+.vercel/
+dist/
+.env*
+*.log
+__pycache__/
+*.pyc
